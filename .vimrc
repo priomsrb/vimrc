@@ -56,7 +56,7 @@ set wildignore=*.o,*.png,*.jpg,*.pyc
 if has('gui_running')
   " set guioptions=cr
   set guifont=DejaVu\ Sans\ Mono:h10
-  source $VIMRUNTIME/mswin.vim
+  " source $VIMRUNTIME/mswin.vim
 endif
 
 " Highlight current line
