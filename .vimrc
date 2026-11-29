@@ -6,7 +6,7 @@ set rtp+=~/.vim/bundle/vundle/
 call vundle#rc()
 
 Bundle 'gmarik/vundle'
-Bundle 'xoria256.vim'
+Bundle 'vim-scripts/xoria256.vim'
 Bundle 'scrooloose/nerdcommenter'
 Bundle 'ShowPairs'
 Bundle 'repeat.vim'
@@ -53,11 +53,11 @@ set noswapfile
 set wildignore=*.o,*.png,*.jpg,*.pyc
 
 " Gui
-set guioptions=cr
 if has('gui_running')
+  set guioptions=cr
   set guifont=DejaVu\ Sans\ Mono:h10
+  source $VIMRUNTIME/mswin.vim
 endif
-source $VIMRUNTIME/mswin.vim
 
 " Highlight current line
 set cul
