@@ -54,7 +54,7 @@ set wildignore=*.o,*.png,*.jpg,*.pyc
 
 " Gui
 if has('gui_running')
-  set guioptions=cr
+  " set guioptions=cr
   set guifont=DejaVu\ Sans\ Mono:h10
   source $VIMRUNTIME/mswin.vim
 endif
